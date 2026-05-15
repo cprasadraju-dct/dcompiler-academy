@@ -1,0 +1,70 @@
+%%[
+  /* Personalization */
+  VAR @firstName, @dashboardUrl
+  SET @firstName = AttributeValue("FirstName")
+  IF EMPTY(@firstName) THEN SET @firstName = "there" ENDIF
+  SET @dashboardUrl = "https://dcompiler-academy.vercel.app/dashboard"
+]%%
+=============================================================
+DCOMPILER ACADEMY
+=============================================================
+
+Welcome, %%=v(@firstName)=%%!
+
+Your DCompiler Academy account is ready. We're excited to help
+you build a programming career with hands-on training, mentor
+support, and real projects.
+
+GO TO YOUR DASHBOARD
+%%=RedirectTo(@dashboardUrl)=%%
+
+-------------------------------------------------------------
+HERE'S HOW TO GET STARTED
+-------------------------------------------------------------
+
+1) Browse the course catalog
+   Six tracks: C, C++, Java, SQL & Databases, Web Development,
+   and Mobile App Development.
+
+2) Enroll in a course
+   Click "Enroll" and the course shows up under "My Courses"
+   on your dashboard.
+
+3) Complete your profile
+   Add your phone number so our mentors can reach you for live
+   sessions and support.
+
+-------------------------------------------------------------
+WHAT YOU CAN LEARN
+-------------------------------------------------------------
+
+  - C Programming
+  - C++
+  - Java
+  - SQL & Databases
+  - Web Development
+  - Mobile App Development
+
+-------------------------------------------------------------
+NEED HELP GETTING STARTED?
+-------------------------------------------------------------
+
+Reply to this email or reach our team at:
+  hello@dcompilertechnologies.com
+
+=============================================================
+
+You're receiving this email because you created an account
+with DCompiler Academy.
+
+DCompiler Technologies
+%%Member_Addr%%
+%%Member_City%%, %%Member_State%% %%Member_PostalCode%%
+%%Member_Country%%
+
+Update preferences: %%profile_center_url%%
+Unsubscribe:        %%unsub_center_url%%
+View in browser:    %%view_email_url%%
+Privacy policy:     https://www.dcompilertechnologies.com/privacy
+
+(c) %%=Format(Now(), "yyyy")=%% DCompiler Technologies. All rights reserved.
